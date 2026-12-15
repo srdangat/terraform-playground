@@ -26,3 +26,6 @@ override.tf.json
 # Local environment files
 .env
 .env.*
+
+# private SSH keys
+*.pem
